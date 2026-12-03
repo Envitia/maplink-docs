@@ -4,7 +4,7 @@ title: "Tracks SDK"
 
 # Tracks SDK
 
-The TrackDisplayManager provides an easy way to create and display dynamic objects representing real-world entities that frequently change position. Tracks can be styled using application-defined symbols, or the APP6A and 2525B military symbology standards.
+The TrackDisplayManager provides an easy way to create and display dynamic objects representing real-world entities that frequently change position. Tracks can be styled using application-defined symbols, or the APP6 and MIL-STD-2525 military symbology standards.
 
 Each real-world entity is represented in the application by an instance of the Track class, which contains information about the entity such as its position, speed and velocity. Each track uses one or more symbol derived classes to define the appearance of the track at various zoom levels, as well as the appearance of the track's selection indicator (to visually identify when a track will be used for application-defined operations) and the appearance of the track's history trail.
 
@@ -21,8 +21,14 @@ Tracks are associated with a drawing surface using the TrackDisplayManager class
 
 </div>
 
+# Tracks Developer Guide
+- [Full Tracks Developer Guide](./tracks/)
+- [Track Display Manager](./tracks/trackmanager)
+- [Track Graphics](./tracks/trackgraphics)
+- [Track Aggregation](./tracks/trackaggregation)
 
-## Track Display Manager Basics
-
-See the API documentation for further details.
+# API Docs
+- [.NET API](../../api/dotnet/group__apigroup__dotnet__track__manager.html)
+- [C++ API](../../api/cpp/group__apigroup__track__manager.html)
+  
 
