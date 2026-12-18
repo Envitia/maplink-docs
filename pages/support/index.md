@@ -6,7 +6,9 @@ title: MapLink Pro Support
 
 <a href="mailto:support@envitia.com" class="btn-sm btn-cta">Create a support ticket</a>
 
-Envitia offers maintenance & support contracts on their products. We have formalised our MapLink Pro version support lifecycle, [see here for details](./version-lifecycle.md).
+## Version Support Lifecyle
+
+Envitia offers maintenance & support contracts on their products. We are formalising our MapLink Pro version support lifecycle, [see here for the draft](./version-lifecycle.md).
 
 ## SDK & Feature Deprecation
 
@@ -23,6 +25,7 @@ A deprecated SDK or feature will continue to be available in the product until t
 ## Resources
 
 <div class="btn-row">
+<p/><a href="version-lifecycle" class="btn-sm">Version Support Lifecycle [draft]</a>
 <p/><a href="platform-support" class="btn-sm">Supported OS & Compilers</a>
 <p/><a href="sdk-support" class="btn-sm">Supported SDKs</a>
 <p/><a href="geospatial-formats" class="btn-sm">Geospatial Formats</a>
