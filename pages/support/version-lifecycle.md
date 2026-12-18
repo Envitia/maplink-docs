@@ -5,6 +5,9 @@ title: MapLink Pro Version Support Lifecycle
 # MapLink Pro Version Support Lifecycle
 
 ## Introduction
+
+> The MapLink Pro Version Support Lifecycle is still in draft, so some details are subject to change.
+
 MapLink Pro 11 brought the product up-to-date and made it better prepared for modern software development where new security issues are being discovered constantly requiring regular updates to all software solutions. The version gave us the foundation to develop the SDKs’ capabilities and respond better to our user's evolving requirements.
 
 As we move forward and to help our users plan to keep their systems up-to-date and resilient, we are formalising our version support lifecycle which is designed to align with market requirements and cyber resilience guidelines (e.g. The EU's Cyber Resilience Act (CRA) which comes fully into force in December 2027).
@@ -44,7 +47,7 @@ The support coverage of each phase in a version’s lifecycle is documented in t
 | **Security updates** | Yes | Critical only | Critical only | No |
 | **New features** | Yes | No | No | No |
 | **Support for new platforms** | Yes | No | No | No |
-| **New licences** | List price | List price +15% | Not sold | Not sold |
-| **Support & maintenance renewal** | List price | Same as GA | Same as Extended | None * |
+| **New licences** | Available | Available | Not available * | Not available * |
+| **Support & maintenance renewal** | Available | Available | Available | Not available * |
 
-<small>* Bespoke support if required, Price on Application (POA).</small>
+<small>* Bespoke availability if required, Price on Application (POA).</small>
