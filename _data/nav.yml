@@ -65,5 +65,5 @@ pages:
   highlight: true
 
 messages:
-- title: New Version Support Lifecycle Published
+- title: Draft Version Support Lifecycle Published
   url: /pages/support/version-lifecycle
